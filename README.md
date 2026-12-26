@@ -1,2 +1,0 @@
-# TEMPERATURE-CONVERTER-CELSIUS-FAHRENHEIT-KELVIN-
-The Temperature Converter is a simple and user-friendly application that converts temperatures between Celsius, Fahrenheit, and Kelvin. Users can enter a temperature, select units, and get instant, accurate results.This project helps students and beginners understand conversion formulas while improving basic programming skills and logical thinking.
